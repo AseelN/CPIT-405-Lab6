@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+.btn {
+  font-size: 2rem;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  cursor: pointer;
+  background-color: #f2f2f2;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background-color: #e0e0e0;
+}
+
+.counter {
+  font-size: 2rem;
+  margin-left: 10px;
+}
+
+textarea {
+  width: 60%;
+  height: 100px;
+  margin-top: 20px;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.action-buttons {
+  margin-top: 15px;
+}
+
+.action-buttons button {
+  font-size: 1.1rem;
+  margin: 5px;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  background-color: #444;
+  color: white;
+  transition: 0.2s;
+}
+
+.action-buttons button:hover {
+  background-color: #666;
+}
+
+#comments-list {
+  margin-top: 20px;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+  background: #f8f8f8;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.comment-item {
+  background: white;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border-left: 4px solid #ccc;
+}
